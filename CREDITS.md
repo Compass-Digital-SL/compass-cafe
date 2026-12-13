@@ -23,4 +23,4 @@ All from Unsplash, "Free to use under the Unsplash License" (https://unsplash.co
 ## Code and fonts
 - three.js 0.187.0, MIT licence (bundled in `assets/js/scene.min.js`, licence comments kept at the end).
 - esbuild 0.28.2, MIT licence (build only).
-- Brygada 1918 and Mulish, SIL Open Font License 1.1, self-hosted from @fontsource (`assets/fonts/OFL-*.txt`).
+- Brygada 1918 and Figtree, SIL Open Font License 1.1, self-hosted from @fontsource (`assets/fonts/OFL-*.txt`).

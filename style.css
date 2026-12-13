@@ -2,8 +2,8 @@
 @font-face { font-family: "Brygada 1918"; src: url("/assets/fonts/brygada-1918-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "Brygada 1918"; src: url("/assets/fonts/brygada-1918-latin-500-italic.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
 @font-face { font-family: "Brygada 1918"; src: url("/assets/fonts/brygada-1918-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Mulish"; src: url("/assets/fonts/mulish-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Mulish"; src: url("/assets/fonts/mulish-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("/assets/fonts/figtree-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("/assets/fonts/figtree-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 
 :root {
   --foam: #F4EDE3;
@@ -17,7 +17,7 @@
   --cherry: #9B2026;
   --rail-w: 9.5rem;
   --serif: "Brygada 1918", "Iowan Old Style", Georgia, serif;
-  --sans: "Mulish", "Segoe UI", system-ui, sans-serif;
+  --sans: "Figtree", "Segoe UI", system-ui, sans-serif;
   --ease: cubic-bezier(.22, .7, .2, 1);
 }
 

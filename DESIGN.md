@@ -7,7 +7,7 @@
 | Ground | milk foam `#F4EDE3`, raised `#FBF7F1`, deep foam `#EADFD0` |
 | Text | espresso `#2B1A12`, roast `#5E463A`, husk `#74594B` |
 | Accent | crema `#B0672E` (rail line, ring marker, chapter numbers), cherry `#9B2026` (errors only) |
-| Type | Brygada 1918 (display, italic first line in the hero) / Mulish (body) |
+| Type | Brygada 1918 (display, italic first line in the hero) / Figtree (body) |
 | Signature | the coffee-ring stain: rail marker, logo, hero backdrop, chat avatar |
 
 **Hero:** object-led. A 3D ceramic cup (lathe geometry, clearcoat glaze, crema texture, steam sprites, soft contact shadow) beside the headline. Drag to turn.
