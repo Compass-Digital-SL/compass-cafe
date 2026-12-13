@@ -253,7 +253,8 @@ button { font: inherit; color: inherit; }
   .hero { grid-template-columns: 1fr; padding-top: 2.5rem; min-height: auto; }
   .hero-stage { width: 86%; order: -1; }
   .chapter { grid-template-columns: 1fr; }
-  .story.is-live .chapter { align-items: end; padding-bottom: 12svh; }
+  .story.is-live .chapter { align-content: end; padding-bottom: 6svh; }
+  .story.is-live .chapter-photo { display: none; }
   .story.is-live .chapter-text { background: color-mix(in srgb, var(--foam) 86%, transparent); border-radius: 1.25rem; padding: 1rem 1.1rem; backdrop-filter: blur(6px); }
   .porthole { width: min(84vw, 52svh); right: 50%; translate: 50% 0; top: 8svh; transform-origin: 50% 40%; }
   .flow-anchor { right: auto; left: 4vw; bottom: auto; top: calc(8svh + min(84vw, 52svh) * .55); width: 40vw; }
