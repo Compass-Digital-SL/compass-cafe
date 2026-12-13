@@ -8,7 +8,7 @@ All from Unsplash, "Free to use under the Unsplash License" (https://unsplash.co
 | Story 01 Fruit | https://unsplash.com/photos/a-bunch-of-coffee-beans-growing-on-a-tree-OE1zLjHsfm0 | Quang Nguyen Vinh |
 | Story 02 Dry | https://unsplash.com/photos/VwG92UTKDGc | Dimitry B |
 | Story 03 Roast | https://unsplash.com/photos/iwcZmTKFo0w | Ichsan Chairul |
-| Story 04 Grind | https://unsplash.com/photos/IxtmPV7YDaM | Nathan Dumlao |
+| Story 04 Grind | https://unsplash.com/photos/f01uTP4gX2c | Najib Kalil |
 | Story 05 Pour | https://unsplash.com/photos/TYIzeCiZ_60 | Karl Fredrickson |
 | Story 06 Cup, hero fallback | https://unsplash.com/photos/MK60jE_6zXU | Charmil Gandhi |
 | Espresso bar | https://unsplash.com/photos/OF0xOem-oIs | Eilis Garvey |
