@@ -1,0 +1,15 @@
+{
+  "name": "compass-cafe",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Cherry & Crema: a Compass Digital concept landing page for a coffee house",
+  "type": "module",
+  "scripts": {
+    "build:scene": "esbuild src/scene.js --bundle --format=esm --minify --target=es2020 --legal-comments=eof --outfile=assets/js/scene.min.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}

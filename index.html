@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cherry &amp; Crema | A Colombo coffee house concept</title>
+<meta name="description" content="Cherry &amp; Crema is a fictional Colombo coffee house by Compass Digital. Scroll from coffee cherry to cup in 3D, then order ahead with the barista chat.">
+<link rel="canonical" href="https://compass-cafe.vercel.app/">
+<meta name="theme-color" content="#F4EDE3">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cherry &amp; Crema">
+<meta property="og:title" content="Cherry &amp; Crema | A Colombo coffee house concept">
+<meta property="og:description" content="A fictional coffee house by Compass Digital: follow the coffee from cherry to cup in 3D, then order ahead by chatting with the barista.">
+<meta property="og:url" content="https://compass-cafe.vercel.app/">
+<meta property="og:image" content="https://compass-cafe.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" href="/assets/fonts/brygada-1918-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://compass-cafe.vercel.app/#website",
+      "url": "https://compass-cafe.vercel.app/",
+      "name": "Cherry & Crema",
+      "description": "A fictional coffee house landing page made by Compass Digital as a design concept. Not a real business.",
+      "publisher": { "@id": "https://compass-cafe.vercel.app/#compass" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://compass-cafe.vercel.app/#compass",
+      "name": "Compass Digital",
+      "email": "info@compassdigital.space",
+      "telephone": "+94763651998",
+      "address": { "@type": "PostalAddress", "addressLocality": "Colombo", "addressCountry": "LK" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="rail" aria-label="Page">
+  <a class="rail-mark" href="#top" aria-label="Cherry &amp; Crema, back to top">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#ring"/></svg>
+    <span>C&amp;C</span>
+  </a>
+  <div class="rail-track" aria-hidden="true"><span class="rail-fill"></span></div>
+  <ol class="rail-list">
+    <li><a href="#fruit" data-rail="fruit"><span class="rail-no">01</span><span class="rail-label">Fruit</span></a></li>
+    <li><a href="#dry" data-rail="dry"><span class="rail-no">02</span><span class="rail-label">Dry</span></a></li>
+    <li><a href="#roast" data-rail="roast"><span class="rail-no">03</span><span class="rail-label">Roast</span></a></li>
+    <li><a href="#grind" data-rail="grind"><span class="rail-no">04</span><span class="rail-label">Grind</span></a></li>
+    <li><a href="#pour" data-rail="pour"><span class="rail-no">05</span><span class="rail-label">Pour</span></a></li>
+    <li><a href="#cup" data-rail="cup"><span class="rail-no">06</span><span class="rail-label">Cup</span></a></li>
+    <li class="rail-gap"><a href="#bar" data-rail="bar"><span class="rail-no">·</span><span class="rail-label">Bar</span></a></li>
+    <li><a href="#menu" data-rail="menu"><span class="rail-no">·</span><span class="rail-label">Menu</span></a></li>
+    <li><a href="#gallery" data-rail="gallery"><span class="rail-no">·</span><span class="rail-label">Gallery</span></a></li>
+    <li><a href="#order" data-rail="order"><span class="rail-no">·</span><span class="rail-label">Order</span></a></li>
+    <li><a href="#visit" data-rail="visit"><span class="rail-no">·</span><span class="rail-label">Visit</span></a></li>
+  </ol>
+  <a class="rail-order" href="#order">Order</a>
+</nav>
+
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="ring" viewBox="0 0 40 40">
+      <path d="M20 3.2c9.6-.3 17 7.6 16.8 16.9-.1 9.5-7.6 16.8-17.1 16.7C10.4 36.7 3.1 29.3 3.2 20 3.3 10.9 10.6 3.4 20 3.2Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="86 6 12 4"/>
+      <path d="M8.5 27.5c2.4 3.6 6.4 6 11 6.2" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+    </symbol>
+  </defs>
+</svg>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<main id="main">
+
+  <header class="hero" id="top">
+    <div class="hero-copy">
+      <p class="kicker">Coffee house · Colombo · a Compass Digital concept</p>
+      <h1>A Colombo coffee house that shows you the whole cup</h1>
+      <p class="lede">Cherry &amp; Crema is a made-up cafe we built to show what a coffee site can do. Scroll to follow one cup from the red cherry on the branch to the crema on top.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#order">Order ahead</a>
+        <a class="btn btn-line" href="#fruit">Read the story</a>
+      </div>
+      <p class="hero-hint" data-hint>Drag the cup to turn it</p>
+    </div>
+    <div class="hero-stage" data-anchor="hero">
+      <svg class="hero-stain" viewBox="0 0 40 40" aria-hidden="true"><use href="#ring"/></svg>
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1771736385651-c071580a9d78?auto=format&amp;fit=crop&amp;w=900&amp;h=900&amp;q=70" srcset="https://images.unsplash.com/photo-1771736385651-c071580a9d78?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70 600w, https://images.unsplash.com/photo-1771736385651-c071580a9d78?auto=format&amp;fit=crop&amp;w=900&amp;h=900&amp;q=70 900w" sizes="(max-width: 760px) 80vw, 40vw" width="900" height="900" alt="A cup of coffee with steam rising from it" fetchpriority="high">
+    </div>
+  </header>
+
+  <section class="story" id="story" aria-label="From cherry to cup">
+    <div class="story-stage" aria-hidden="true">
+      <div class="porthole" data-porthole>
+        <div class="porthole-rim"></div>
+      </div>
+      <div class="flow-anchor" data-anchor="flow"></div>
+      <p class="story-count"><span data-count>01</span> / 06</p>
+    </div>
+
+    <div class="chapters">
+      <article class="chapter" id="fruit" data-ch="0">
+        <div class="chapter-text">
+          <p class="chapter-no">01 · Fruit</p>
+          <h2>It starts as a cherry</h2>
+          <p>Coffee is the seed of a small red fruit. Each cherry holds two beans, picked when the skin turns deep red.</p>
+        </div>
+        <figure class="chapter-photo" data-photo="0">
+          <img src="https://images.unsplash.com/photo-1677123617592-5c30e34f40e9?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70" srcset="https://images.unsplash.com/photo-1677123617592-5c30e34f40e9?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70 600w, https://images.unsplash.com/photo-1677123617592-5c30e34f40e9?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70 1100w" sizes="(max-width: 760px) 90vw, 46vw" width="1100" height="1100" alt="Coffee cherries growing on a branch" loading="lazy" data-focus="50% 45%">
+        </figure>
+      </article>
+
+      <article class="chapter" id="dry" data-ch="1">
+        <div class="chapter-text">
+          <p class="chapter-no">02 · Dry</p>
+          <h2>Then it waits in the sun</h2>
+          <p>The beans dry slowly on raised beds and in wooden boxes, turned by hand, until they rattle in their husks.</p>
+        </div>
+        <figure class="chapter-photo" data-photo="1">
+          <img src="https://images.unsplash.com/photo-1649616551649-06bbf4d11354?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70" srcset="https://images.unsplash.com/photo-1649616551649-06bbf4d11354?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70 600w, https://images.unsplash.com/photo-1649616551649-06bbf4d11354?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70 1100w" sizes="(max-width: 760px) 90vw, 46vw" width="1100" height="1100" alt="Coffee beans drying in wooden boxes" loading="lazy" data-focus="50% 55%">
+        </figure>
+      </article>
+
+      <article class="chapter" id="roast" data-ch="2">
+        <div class="chapter-text">
+          <p class="chapter-no">03 · Roast</p>
+          <h2>Heat turns green to brown</h2>
+          <p>In the drum the pale green beans tumble, crack and darken. Sugars caramelise and the smell of coffee arrives.</p>
+        </div>
+        <figure class="chapter-photo" data-photo="2">
+          <img src="https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70" srcset="https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70 600w, https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70 1100w" sizes="(max-width: 760px) 90vw, 46vw" width="1100" height="1100" alt="Freshly roasted coffee beans" loading="lazy" data-focus="50% 50%">
+        </figure>
+      </article>
+
+      <article class="chapter" id="grind" data-ch="3">
+        <div class="chapter-text">
+          <p class="chapter-no">04 · Grind</p>
+          <h2>Ground just before it's brewed</h2>
+          <p>Ground coffee loses its scent within minutes, so a good bar grinds for every cup, coarse for filter and fine for espresso.</p>
+        </div>
+        <figure class="chapter-photo" data-photo="3">
+          <img src="https://images.unsplash.com/photo-1573628684835-ca186702bbde?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70" srcset="https://images.unsplash.com/photo-1573628684835-ca186702bbde?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70 600w, https://images.unsplash.com/photo-1573628684835-ca186702bbde?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70 1100w" sizes="(max-width: 760px) 90vw, 46vw" width="1100" height="1100" alt="Coffee being ground" loading="lazy" data-focus="50% 50%">
+        </figure>
+      </article>
+
+      <article class="chapter" id="pour" data-ch="4">
+        <div class="chapter-text">
+          <p class="chapter-no">05 · Pour</p>
+          <h2>Water, slowly</h2>
+          <p>Hot water goes over the grounds in slow circles. The first drops bloom, then the coffee runs down into the cup.</p>
+        </div>
+        <figure class="chapter-photo" data-photo="4">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70" srcset="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70 600w, https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70 1100w" sizes="(max-width: 760px) 90vw, 46vw" width="1100" height="1100" alt="Water poured from a kettle over a pour-over coffee filter" loading="lazy" data-focus="55% 45%">
+        </figure>
+      </article>
+
+      <article class="chapter" id="cup" data-ch="5">
+        <div class="chapter-text">
+          <p class="chapter-no">06 · Cup</p>
+          <h2>And then it's yours</h2>
+          <p>Months of work, a few minutes at the bar. Tell the barista what you'd like and it will be waiting when you arrive.</p>
+          <a class="btn btn-solid" href="#order">Order ahead</a>
+        </div>
+        <figure class="chapter-photo" data-photo="5">
+          <img src="https://images.unsplash.com/photo-1771736385651-c071580a9d78?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70" srcset="https://images.unsplash.com/photo-1771736385651-c071580a9d78?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70 600w, https://images.unsplash.com/photo-1771736385651-c071580a9d78?auto=format&amp;fit=crop&amp;w=1100&amp;h=1100&amp;q=70 1100w" sizes="(max-width: 760px) 90vw, 46vw" width="1100" height="1100" alt="A steaming cup of coffee" loading="lazy" data-focus="50% 55%">
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <section class="bar" id="bar" aria-labelledby="bar-title">
+    <div class="section-head">
+      <p class="kicker">Behind the bar</p>
+      <h2 id="bar-title">Three ways to have it</h2>
+    </div>
+    <ul class="services">
+      <li class="service">
+        <div class="service-photo"><img src="https://images.unsplash.com/photo-1757949921983-ab4c911cc3fe?auto=format&amp;fit=crop&amp;w=900&amp;h=1100&amp;q=70" width="900" height="1100" alt="A barista pouring milk into coffee cups" loading="lazy"></div>
+        <h3>The espresso bar</h3>
+        <p>Espresso, flat whites and lattes, pulled to order with dairy or oat milk.</p>
+      </li>
+      <li class="service">
+        <div class="service-photo"><img src="https://images.unsplash.com/photo-1758221052634-33f352d1318b?auto=format&amp;fit=crop&amp;w=900&amp;h=1100&amp;q=70" width="900" height="1100" alt="Coffee brewing through a paper pour-over filter" loading="lazy"></div>
+        <h3>The slow bar</h3>
+        <p>Single-origin coffee brewed by hand, one pour-over at a time, for when you can stay a while.</p>
+      </li>
+      <li class="service">
+        <div class="service-photo"><img src="https://images.unsplash.com/photo-1607681034540-2c46cc71896d?auto=format&amp;fit=crop&amp;w=900&amp;h=1100&amp;q=70" width="900" height="1100" alt="A scoop of roasted coffee beans" loading="lazy"></div>
+        <h3>Beans to take home</h3>
+        <p>Whole beans or ground for your brewer at home, weighed out at the counter.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="section-head">
+      <p class="kicker">Menu</p>
+      <h2 id="menu-title">What the barista can make</h2>
+      <p class="sample-note">Sample menu and prices, for this concept only.</p>
+    </div>
+    <ul class="menu-list" data-sample>
+      <li><span class="m-name">Espresso</span><span class="m-dots"></span><span class="m-price">LKR 650</span><button class="m-add" type="button" data-add="Espresso">Add to order</button></li>
+      <li><span class="m-name">Flat white</span><span class="m-dots"></span><span class="m-price">LKR 950</span><button class="m-add" type="button" data-add="Flat white">Add to order</button></li>
+      <li><span class="m-name">Cinnamon cappuccino</span><span class="m-dots"></span><span class="m-price">LKR 1,000</span><button class="m-add" type="button" data-add="Cinnamon cappuccino">Add to order</button></li>
+      <li><span class="m-name">Iced latte</span><span class="m-dots"></span><span class="m-price">LKR 1,050</span><button class="m-add" type="button" data-add="Iced latte">Add to order</button></li>
+      <li><span class="m-name">Kithul cold brew</span><span class="m-dots"></span><span class="m-price">LKR 1,100</span><button class="m-add" type="button" data-add="Kithul cold brew">Add to order</button></li>
+      <li><span class="m-name">Pour-over, single origin</span><span class="m-dots"></span><span class="m-price">LKR 1,200</span><button class="m-add" type="button" data-add="Pour-over">Add to order</button></li>
+      <li><span class="m-name">Butter cake slice</span><span class="m-dots"></span><span class="m-price">LKR 600</span><button class="m-add" type="button" data-add="Butter cake slice">Add to order</button></li>
+    </ul>
+  </section>
+
+  <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="section-head">
+      <p class="kicker">Gallery</p>
+      <h2 id="gallery-title">From the bar</h2>
+      <p>Photos of coffee being made. Tap one to look closer.</p>
+    </div>
+    <div class="coasters" data-coasters>
+      <button class="coaster" type="button" data-full="https://images.unsplash.com/photo-1532713107108-dfb5d8d2fc42?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-caption="Latte poured over coffee. Photo: Brent Gorwin, Unsplash"><img src="https://images.unsplash.com/photo-1532713107108-dfb5d8d2fc42?auto=format&amp;fit=crop&amp;w=640&amp;h=640&amp;q=70" width="640" height="640" alt="A barista pouring latte over coffee" loading="lazy"></button>
+      <button class="coaster" type="button" data-full="https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-caption="Espresso. Photo: Nathan Dumlao, Unsplash"><img src="https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&amp;fit=crop&amp;w=640&amp;h=640&amp;q=70" width="640" height="640" alt="A shot of espresso" loading="lazy"></button>
+      <button class="coaster" type="button" data-full="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-caption="Latte art. Photo: Nathan Dumlao, Unsplash"><img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&amp;fit=crop&amp;w=640&amp;h=640&amp;q=70" width="640" height="640" alt="A latte with a heart drawn in the foam" loading="lazy"></button>
+      <button class="coaster" type="button" data-full="https://images.unsplash.com/photo-1507915135761-41a0a222c709?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-caption="Pouring a cup. Photo: Brooke Cagle, Unsplash"><img src="https://images.unsplash.com/photo-1507915135761-41a0a222c709?auto=format&amp;fit=crop&amp;w=640&amp;h=640&amp;q=70" width="640" height="640" alt="A person pouring coffee into a white ceramic cup" loading="lazy"></button>
+      <button class="coaster" type="button" data-full="https://images.unsplash.com/photo-1514066558159-fc8c737ef259?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-caption="Steamed milk poured. Photo: Nathan Dumlao, Unsplash"><img src="https://images.unsplash.com/photo-1514066558159-fc8c737ef259?auto=format&amp;fit=crop&amp;w=640&amp;h=640&amp;q=70" width="640" height="640" alt="Steamed milk being poured into a coffee" loading="lazy"></button>
+    </div>
+    <dialog class="viewer" data-viewer aria-label="Photo">
+      <img src="" alt="" width="1600" height="1067" data-viewer-img>
+      <p data-viewer-caption></p>
+      <button class="viewer-close" type="button" data-viewer-close>Close</button>
+    </dialog>
+  </section>
+
+  <section class="order" id="order" aria-labelledby="order-title">
+    <div class="section-head">
+      <p class="kicker">Order ahead</p>
+      <h2 id="order-title">Tell the barista what you'd like</h2>
+      <p>A few quick questions, then your order goes by WhatsApp or email. Nothing is paid here.</p>
+    </div>
+
+    <div class="chat" data-chat>
+      <div class="chat-head">
+        <span class="chat-avatar" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#ring"/></svg></span>
+        <div><p class="chat-who">The barista</p><p class="chat-status">Usually answers in a few minutes</p></div>
+      </div>
+      <ol class="chat-log" role="log" aria-live="polite" aria-label="Order conversation" data-log></ol>
+      <div class="chat-reply" data-reply></div>
+    </div>
+
+    <div class="chat-fallback">
+      <p>To order, send what you'd like, how many, pickup or a table, and when you'll arrive:</p>
+      <p><a class="btn btn-solid" href="https://wa.me/94763651998" data-contact="whatsapp">WhatsApp +94 76 365 1998</a> <a class="btn btn-line" href="mailto:info@compassdigital.space" data-contact="email">info@compassdigital.space</a></p>
+    </div>
+    <p class="order-note">Cherry &amp; Crema is a concept, so your message goes to Compass Digital, the studio that made this page.</p>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="section-head">
+      <p class="kicker">Visit and contact</p>
+      <h2 id="visit-title">Want a site like this?</h2>
+      <p>Cherry &amp; Crema isn't a real cafe. Compass Digital made it to show how a coffee house can tell its story online. If you run one, talk to us.</p>
+    </div>
+    <ul class="contacts">
+      <li><span class="c-label">WhatsApp</span><a href="https://wa.me/94763651998" data-contact="whatsapp">+94 76 365 1998</a></li>
+      <li><span class="c-label">Phone</span><a href="tel:+94763651998" data-contact="phone">+94 76 365 1998</a></li>
+      <li><span class="c-label">Email</span><a href="mailto:info@compassdigital.space" data-contact="email">info@compassdigital.space</a></li>
+      <li><span class="c-label">Studio</span><span data-contact="address">Colombo, Sri Lanka</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot-brand">Cherry &amp; Crema</p>
+  <p>A fictional coffee house: a design concept by Compass Digital, Colombo. The menu, prices and story are samples.</p>
+  <details class="credits">
+    <summary>Photo credits</summary>
+    <p>All photos from Unsplash, free to use under the Unsplash License:
+      <a href="https://unsplash.com/photos/a-bunch-of-coffee-beans-growing-on-a-tree-OE1zLjHsfm0">Quang Nguyen Vinh</a>,
+      <a href="https://unsplash.com/photos/VwG92UTKDGc">Dimitry B</a>,
+      <a href="https://unsplash.com/photos/iwcZmTKFo0w">Ichsan Chairul</a>,
+      <a href="https://unsplash.com/photos/IxtmPV7YDaM">Nathan Dumlao</a>,
+      <a href="https://unsplash.com/photos/TYIzeCiZ_60">Karl Fredrickson</a>,
+      <a href="https://unsplash.com/photos/MK60jE_6zXU">Charmil Gandhi</a>,
+      <a href="https://unsplash.com/photos/OF0xOem-oIs">Eilis Garvey</a>,
+      <a href="https://unsplash.com/photos/a0v-gPTSopg">Marie G.</a>,
+      <a href="https://unsplash.com/photos/YC6RVdoTtIk">Tim Mossholder</a>,
+      <a href="https://unsplash.com/photos/vhQUnmnOLys">Brent Gorwin</a>,
+      <a href="https://unsplash.com/photos/So7cyDtlmls">Nathan Dumlao</a>,
+      <a href="https://unsplash.com/photos/XOhI_kW_TaM">Nathan Dumlao</a>,
+      <a href="https://unsplash.com/photos/X4RJG4aNi8o">Brooke Cagle</a>,
+      <a href="https://unsplash.com/photos/2z3MOB3kfJU">Nathan Dumlao</a>.
+      3D made with three.js.</p>
+  </details>
+  <p class="foot-small">© Compass Digital</p>
+</footer>
+
+<script type="module" src="/script.js"></script>
+</body>
+</html>
