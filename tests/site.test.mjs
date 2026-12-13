@@ -10,7 +10,7 @@ const read = (p) => readFileSync(join(root, p), 'utf8');
 const html = read('index.html');
 const css = read('style.css');
 const js = read('script.js');
-const SITE = 'https://compass-cafe.vercel.app/';
+const SITE = 'https://compass-cafe-tau.vercel.app/';
 
 test('one h1, title and description lengths', () => {
   assert.equal((html.match(/<h1[\s>]/g) || []).length, 1);

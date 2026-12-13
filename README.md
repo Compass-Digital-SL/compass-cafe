@@ -2,7 +2,7 @@
 
 A Compass Digital showcase landing page for a coffee house. Cherry & Crema is a **fictional** cafe in Colombo, made to show what a coffee shop site can do. It is not a real business.
 
-Live: https://compass-cafe.vercel.app/
+Live: https://compass-cafe-tau.vercel.app/
 
 ## What's on the page
 
